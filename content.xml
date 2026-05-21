@@ -1,0 +1,1080 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260521181819KS18HU</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260521181819YCC2UQ</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Aprendo y me comunico con las tecnologías</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Proyecto de competencia digital e inclusión para el Aula de Apoyo a la Integración</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Paula Luque Cruz</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto dirigido a alumnado de Educación Primaria atendido en el Aula de Apoyo a la Integración.
+La propuesta trabaja la competencia digital, la comunicación y la autonomía mediante metodologías activas, recursos visuales y herramientas tecnológicas accesibles y adaptadas.
+El proyecto incorpora actividades interactivas, apoyos visuales y principios del Diseño Universal para el Aprendizaje (DUA), favoreciendo la inclusión y la participación activa del alumnado.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779376194414</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpfmn6n3-h39b0odvm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfmn6n3-h39b0odvm</odePageId>
+      <odeBlockId>block-1779290435115-5smddzqdi</odeBlockId>
+      <blockName>Proyecto de competencia digital e inclusión</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfmn6n3-h39b0odvm</odePageId>
+          <odeBlockId>block-1779290435115-5smddzqdi</odeBlockId>
+          <odeIdeviceId>idevice-1779290435113-6h2pruru0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Proyecto dirigido al alumnado de Educación Primaria atendido en el Aula de Apoyo a la Integración.</p>
+<p style="text-align: justify;">A través de metodologías activas, apoyos visuales y herramientas digitales accesibles, el alumnado desarrollará habilidades relacionadas con:</p>
+<ul>
+<li style="text-align: justify;">la competencia digital,</li>
+<li style="text-align: justify;">la comunicación,</li>
+<li style="text-align: justify;">la autonomía,</li>
+<li style="text-align: justify;">el uso seguro y responsable de la tecnología.</li>
+</ul>
+<p style="text-align: justify;">El proyecto sigue principios del Diseño Universal para el Aprendizaje (DUA), favoreciendo la inclusión, la participación y el aprendizaje significativo.</p>
+<p><img src="{{context_path}}/content/resources/ninos-usando-tableta-iconos-educacion_1308-86754.jpg.avif" width="405" height="354" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: center;"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779290435113-6h2pruru0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Proyecto dirigido al alumnado de Educación Primaria atendido en el Aula de Apoyo a la Integración.</p>\n<p style=\"text-align: justify;\">A través de metodologías activas, apoyos visuales y herramientas digitales accesibles, el alumnado desarrollará habilidades relacionadas con:</p>\n<ul>\n<li style=\"text-align: justify;\">la competencia digital,</li>\n<li style=\"text-align: justify;\">la comunicación,</li>\n<li style=\"text-align: justify;\">la autonomía,</li>\n<li style=\"text-align: justify;\">el uso seguro y responsable de la tecnología.</li>\n</ul>\n<p style=\"text-align: justify;\">El proyecto sigue principios del Diseño Universal para el Aprendizaje (DUA), favoreciendo la inclusión, la participación y el aprendizaje significativo.</p>\n<p><img src=\"{{context_path}}/content/resources/ninos-usando-tableta-iconos-educacion_1308-86754.jpg.avif\" width=\"405\" height=\"354\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p style=\"text-align: center;\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpfmn6n3-h39b0odvm</odePageId>
+      <odeBlockId>block-1779291520698-691o7gdgp</odeBlockId>
+      <blockName>¿Qué vamos a aprender?</blockName>
+      <iconName>objectives</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfmn6n3-h39b0odvm</odePageId>
+          <odeBlockId>block-1779291520698-691o7gdgp</odeBlockId>
+          <odeIdeviceId>idevice-1779291520696-wmhflyu6f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li style="text-align: justify;">A utilizar la tecnología de forma segura.</li>
+<li style="text-align: justify;">A comunicarnos y participar respetando las normas digitales.</li>
+<li style="text-align: justify;">A crear pequeños recursos digitales.</li>
+<li style="text-align: justify;">A trabajar de manera colaborativa y responsable.</li>
+<li style="text-align: justify;">A desarrollar nuestra autonomía utilizando herramientas digitales accesibles.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779291520696-wmhflyu6f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li style=\"text-align: justify;\">A utilizar la tecnología de forma segura.</li>\n<li style=\"text-align: justify;\">A comunicarnos y participar respetando las normas digitales.</li>\n<li style=\"text-align: justify;\">A crear pequeños recursos digitales.</li>\n<li style=\"text-align: justify;\">A trabajar de manera colaborativa y responsable.</li>\n<li style=\"text-align: justify;\">A desarrollar nuestra autonomía utilizando herramientas digitales accesibles.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfmn6n5-c8b61qghp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Uso seguro de internet</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Uso seguro de internet</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Uso seguro de internet</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfmn6n5-c8b61qghp</odePageId>
+      <odeBlockId>block-1779291952196-j174a56i9</odeBlockId>
+      <blockName>Aprendemos a protegernos en internet</blockName>
+      <iconName>explore</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfmn6n5-c8b61qghp</odePageId>
+          <odeBlockId>block-1779291952196-j174a56i9</odeBlockId>
+          <odeIdeviceId>idevice-1779291952194-o19uf24dt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Aprenderemos a utilizar internet y las herramientas digitales de forma segura, responsable y respetuosa.</p>
+<p style="text-align: justify;">Para ello, seguiremos unas normas básicas relacionadas con:</p>
+<ul>
+<li style="text-align: justify;">la protección de datos personales,</li>
+<li style="text-align: justify;">el respeto hacia otras personas,</li>
+<li style="text-align: justify;">el uso adecuado de dispositivos digitales,</li>
+<li style="text-align: justify;">y la seguridad en internet.</li>
+</ul>
+<p><img src="{{context_path}}/content/resources/¡Usamos internet de forma segura!.png" width="340" height="721" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: center;"><em>Internet es una herramienta para aprender, crear y comunicarnos de forma segura.</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779291952194-o19uf24dt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Aprenderemos a utilizar internet y las herramientas digitales de forma segura, responsable y respetuosa.</p>\n<p style=\"text-align: justify;\">Para ello, seguiremos unas normas básicas relacionadas con:</p>\n<ul>\n<li style=\"text-align: justify;\">la protección de datos personales,</li>\n<li style=\"text-align: justify;\">el respeto hacia otras personas,</li>\n<li style=\"text-align: justify;\">el uso adecuado de dispositivos digitales,</li>\n<li style=\"text-align: justify;\">y la seguridad en internet.</li>\n</ul>\n<p><img src=\"{{context_path}}/content/resources/¡Usamos internet de forma segura!.png\" width=\"340\" height=\"721\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p style=\"text-align: center;\"><em>Internet es una herramienta para aprender, crear y comunicarnos de forma segura.</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfmn6n5-8gc4by9j2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfmn6n5-8gc4by9j2</odePageId>
+      <odeBlockId>block-1779292937098-jcuct2pye</odeBlockId>
+      <blockName>Creamos nuestro producto digital</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfmn6n5-8gc4by9j2</odePageId>
+          <odeBlockId>block-1779292937098-jcuct2pye</odeBlockId>
+          <odeIdeviceId>idevice-1779292937096-6lajlm3jg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><span style="color: #97ecf7;"><strong>¿Qué vamos a hacer?</strong></span></p>
+<p style="text-align: justify;">El alumnado elaborará un pequeño producto digital relacionado con el uso seguro y responsable de la tecnología.</p>
+<p style="text-align: justify;">Cada alumno o alumna participará en la creación de:</p>
+<ul>
+<li style="text-align: justify;">un mural digital,</li>
+<li style="text-align: justify;">una presentación visual sencilla,</li>
+<li style="text-align: justify;">o una secuencia de normas digitales adaptadas.</li>
+</ul>
+<p style="text-align: justify;">Para ello utilizaremos herramientas accesibles y visuales que favorezcan la participación y la autonomía del alumnado.</p>
+<p style="text-align: center;"><span style="color: #b96ad9;"><strong>Herramientas que utilizaremos</strong></span></p>
+<ul>
+<li style="text-align: justify;">Canva</li>
+<li style="text-align: justify;">Tablets</li>
+<li style="text-align: justify;">Pizarra digital</li>
+<li style="text-align: justify;">Recursos visuales y pictogramas</li>
+</ul>
+<p style="text-align: center;"><span style="color: #ffb863;"><strong>¿Qué aprenderemos?</strong></span></p>
+<ul>
+<li style="text-align: justify;">A utilizar herramientas digitales sencillas.</li>
+<li style="text-align: justify;">A trabajar de forma colaborativa.</li>
+<li style="text-align: justify;">A respetar las normas digitales.</li>
+<li style="text-align: justify;">A comunicar ideas mediante recursos visuales.</li>
+<li style="text-align: justify;">A desarrollar la autonomía en el uso de la tecnología.</li>
+</ul>
+<p><img src="{{context_path}}/content/resources/2d1553cb-b05b-47ea-a8c9-5f60677ce03b.png" width="450" height="300" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: center;"><em>Nuestro trabajo se compartirá en el aula para aprender juntos y utilizar la tecnología de forma responsable.</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779292937096-6lajlm3jg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><span style=\"color: #97ecf7;\"><strong>¿Qué vamos a hacer?</strong></span></p>\n<p style=\"text-align: justify;\">El alumnado elaborará un pequeño producto digital relacionado con el uso seguro y responsable de la tecnología.</p>\n<p style=\"text-align: justify;\">Cada alumno o alumna participará en la creación de:</p>\n<ul>\n<li style=\"text-align: justify;\">un mural digital,</li>\n<li style=\"text-align: justify;\">una presentación visual sencilla,</li>\n<li style=\"text-align: justify;\">o una secuencia de normas digitales adaptadas.</li>\n</ul>\n<p style=\"text-align: justify;\">Para ello utilizaremos herramientas accesibles y visuales que favorezcan la participación y la autonomía del alumnado.</p>\n<p style=\"text-align: center;\"><span style=\"color: #b96ad9;\"><strong>Herramientas que utilizaremos</strong></span></p>\n<ul>\n<li style=\"text-align: justify;\">Canva</li>\n<li style=\"text-align: justify;\">Tablets</li>\n<li style=\"text-align: justify;\">Pizarra digital</li>\n<li style=\"text-align: justify;\">Recursos visuales y pictogramas</li>\n</ul>\n<p style=\"text-align: center;\"><span style=\"color: #ffb863;\"><strong>¿Qué aprenderemos?</strong></span></p>\n<ul>\n<li style=\"text-align: justify;\">A utilizar herramientas digitales sencillas.</li>\n<li style=\"text-align: justify;\">A trabajar de forma colaborativa.</li>\n<li style=\"text-align: justify;\">A respetar las normas digitales.</li>\n<li style=\"text-align: justify;\">A comunicar ideas mediante recursos visuales.</li>\n<li style=\"text-align: justify;\">A desarrollar la autonomía en el uso de la tecnología.</li>\n</ul>\n<p><img src=\"{{context_path}}/content/resources/2d1553cb-b05b-47ea-a8c9-5f60677ce03b.png\" width=\"450\" height=\"300\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p style=\"text-align: center;\"><em>Nuestro trabajo se compartirá en el aula para aprender juntos y utilizar la tecnología de forma responsable.</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfmn6n6-b5j3jrn8m</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para alumnado</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfmn6n6-b5j3jrn8m</odePageId>
+      <odeBlockId>block-1779293736169-sy4b9l2es</odeBlockId>
+      <blockName>Recursos digitales para aprender</blockName>
+      <iconName>calculate</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfmn6n6-b5j3jrn8m</odePageId>
+          <odeBlockId>block-1779293736169-sy4b9l2es</odeBlockId>
+          <odeIdeviceId>idevice-1779293736167-pyuxe7ra9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">En este espacio encontrarás diferentes recursos digitales que utilizaremos durante el proyecto.</p>
+<p style="text-align: justify;">Podrás acceder a:</p>
+<ul>
+<li style="text-align: justify;">juegos interactivos,</li>
+<li style="text-align: justify;">vídeos educativos,</li>
+<li style="text-align: justify;">herramientas digitales,</li>
+<li style="text-align: justify;">pictogramas,</li>
+<li style="text-align: justify;">y actividades adaptadas para aprender de forma visual y dinámica.</li>
+</ul>
+<p>Accede a <a href="https://padlet.com/pluqcru690/recursos-para-aprender-con-tecnologia-fukh4ijgbyqt6tno/wish/lkDVaKVx4mzyWPp9" title="">nuestros recursos digitales</a></p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/Captura de pantalla 2026-05-20 a las 18.23.41.png" width="377" height="197" alt="" style="display: block; margin-left: auto; margin-right: auto;" /><em>Utilizaremos estos recursos para aprender, investigar y crear juntos.</em></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779293736167-pyuxe7ra9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">En este espacio encontrarás diferentes recursos digitales que utilizaremos durante el proyecto.</p>\n<p style=\"text-align: justify;\">Podrás acceder a:</p>\n<ul>\n<li style=\"text-align: justify;\">juegos interactivos,</li>\n<li style=\"text-align: justify;\">vídeos educativos,</li>\n<li style=\"text-align: justify;\">herramientas digitales,</li>\n<li style=\"text-align: justify;\">pictogramas,</li>\n<li style=\"text-align: justify;\">y actividades adaptadas para aprender de forma visual y dinámica.</li>\n</ul>\n<p>Accede a <a href=\"https://padlet.com/pluqcru690/recursos-para-aprender-con-tecnologia-fukh4ijgbyqt6tno/wish/lkDVaKVx4mzyWPp9\" title=\"\">nuestros recursos digitales</a></p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-05-20 a las 18.23.41.png\" width=\"377\" height=\"197\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><em>Utilizaremos estos recursos para aprender, investigar y crear juntos.</em></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfmn6n6-gxwdeh612</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para docentes</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para docentes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para docentes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfmn6n6-gxwdeh612</odePageId>
+      <odeBlockId>block-1779376325225-swdvb5nun</odeBlockId>
+      <blockName>Recursos y herramientas para docentes</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfmn6n6-gxwdeh612</odePageId>
+          <odeBlockId>block-1779376325225-swdvb5nun</odeBlockId>
+          <odeIdeviceId>idevice-1779376325223-56yy25sdj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">En este espacio se recopilan diferentes herramientas, recursos y materiales digitales útiles para la organización y el desarrollo del proyecto.</p>
+<p>Estos recursos permiten:</p>
+<ul>
+<li>crear materiales adaptados,</li>
+<li>diseñar actividades interactivas,</li>
+<li>utilizar apoyos visuales,</li>
+<li>y favorecer la inclusión y la participación del alumnado.</li>
+</ul>
+<p style="text-align: center;"><span style="color: #9697f2;"><strong>Herramientas recomendadas</strong></span><br /></p>
+<ul>
+<li>ARASAAC</li>
+<li>Wordwall</li>
+<li>YouTube</li>
+<li>AulaPT</li>
+<li>Moodle</li>
+</ul>
+<p>Accede a los <a href="https://www.symbaloo.com/shared/AAAAASIcObwAA41-5EdxPg==" title="">recursos para docentes</a></p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-05-21 a las 17.15.20.png" width="352" height="183" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: center;"><em>Compartimos recursos y herramientas digitales para seguir aprendiendo y mejorando nuestra práctica docente.</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779376325223-56yy25sdj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">En este espacio se recopilan diferentes herramientas, recursos y materiales digitales útiles para la organización y el desarrollo del proyecto.</p>\n<p>Estos recursos permiten:</p>\n<ul>\n<li>crear materiales adaptados,</li>\n<li>diseñar actividades interactivas,</li>\n<li>utilizar apoyos visuales,</li>\n<li>y favorecer la inclusión y la participación del alumnado.</li>\n</ul>\n<p style=\"text-align: center;\"><span style=\"color: #9697f2;\"><strong>Herramientas recomendadas</strong></span><br /></p>\n<ul>\n<li>ARASAAC</li>\n<li>Wordwall</li>\n<li>YouTube</li>\n<li>AulaPT</li>\n<li>Moodle</li>\n</ul>\n<p>Accede a los <a href=\"https://www.symbaloo.com/shared/AAAAASIcObwAA41-5EdxPg==\" title=\"\">recursos para docentes</a></p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-05-21 a las 17.15.20.png\" width=\"352\" height=\"183\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p style=\"text-align: center;\"><em>Compartimos recursos y herramientas digitales para seguir aprendiendo y mejorando nuestra práctica docente.</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfmn6n6-gcygfoo63</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfmn6n6-gcygfoo63</odePageId>
+      <odeBlockId>block-1779376963308-sd7oohehp</odeBlockId>
+      <blockName>Organización del proyecto</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfmn6n6-gcygfoo63</odePageId>
+          <odeBlockId>block-1779376963308-sd7oohehp</odeBlockId>
+          <odeIdeviceId>idevice-1779376963307-yc5pn5szb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Durante el proyecto realizaremos diferentes actividades relacionadas con la competencia digital, el trabajo cooperativo y el uso seguro de la tecnología.</p>
+<p style="text-align: justify;">La siguiente línea temporal nos ayudará a conocer:</p>
+<ul>
+<li style="text-align: justify;">las tareas que realizaremos,</li>
+<li style="text-align: justify;">los agrupamientos,</li>
+<li style="text-align: justify;">las herramientas digitales,</li>
+<li style="text-align: justify;">y la organización de las sesiones.</li>
+</ul>
+<p><br /></p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/Linea temporal.png" width="735" height="414" alt="" /></p>
+<p style="text-align: center;"><em>Aprendemos paso a paso utilizando herramientas digitales accesibles y adaptadas.</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779376963307-yc5pn5szb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Durante el proyecto realizaremos diferentes actividades relacionadas con la competencia digital, el trabajo cooperativo y el uso seguro de la tecnología.</p>\n<p style=\"text-align: justify;\">La siguiente línea temporal nos ayudará a conocer:</p>\n<ul>\n<li style=\"text-align: justify;\">las tareas que realizaremos,</li>\n<li style=\"text-align: justify;\">los agrupamientos,</li>\n<li style=\"text-align: justify;\">las herramientas digitales,</li>\n<li style=\"text-align: justify;\">y la organización de las sesiones.</li>\n</ul>\n<p><br /></p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Linea temporal.png\" width=\"735\" height=\"414\" alt=\"\" /></p>\n<p style=\"text-align: center;\"><em>Aprendemos paso a paso utilizando herramientas digitales accesibles y adaptadas.</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfmn6n6-zzfh641gk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfmn6n6-zzfh641gk</odePageId>
+      <odeBlockId>block-1779377234789-wx7ax6nca</odeBlockId>
+      <blockName>¿Cómo vamos a evaluar?</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfmn6n6-zzfh641gk</odePageId>
+          <odeBlockId>block-1779377234789-wx7ax6nca</odeBlockId>
+          <odeIdeviceId>idevice-1779377234788-4zo43wcrk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Durante el proyecto utilizaremos diferentes instrumentos de evaluación para conocer los avances del alumnado y ofrecer ayuda y retroalimentación durante el proceso de aprendizaje.</p>
+<p>La evaluación será:</p>
+<ul>
+<li>continua,</li>
+<li>adaptada,</li>
+<li>visual,</li>
+<li>y centrada en la participación y el progreso individual.</li>
+</ul>
+<p style="text-align: center;"><span style="color: #169179;"><strong>Instrumentos de evaluación</strong></span><br /></p>
+<ul>
+<li>Rúbrica sencilla adaptada.</li>
+<li>Observación directa.</li>
+<li>Diana de autoevaluación.</li>
+<li>Registro de participación y autonomía.</li>
+</ul>
+<p style="text-align: justify;"><span style="color: #d0f5a4;"><strong>Rúbrica de evaluación: </strong></span>Utilizaremos una rúbrica adaptada para valorar la participación, el uso de herramientas digitales y el trabajo realizado durante el proyecto.</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/Diseño sin título-2.png" width="555" height="392" alt="" /></p>
+<p style="text-align: justify;"><span style="color: #d0f5a4;"><strong>Diana de autoevaluación:</strong></span> La diana permitirá que el alumnado reflexione sobre su propio aprendizaje de forma visual y sencilla.</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/Diseño sin título.png" width="555" height="393" alt="" /></p>
+<p style="text-align: center;"><em>Reflexionamos sobre nuestro aprendizaje y aprendemos a mejorar paso a paso.</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779377234788-4zo43wcrk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Durante el proyecto utilizaremos diferentes instrumentos de evaluación para conocer los avances del alumnado y ofrecer ayuda y retroalimentación durante el proceso de aprendizaje.</p>\n<p>La evaluación será:</p>\n<ul>\n<li>continua,</li>\n<li>adaptada,</li>\n<li>visual,</li>\n<li>y centrada en la participación y el progreso individual.</li>\n</ul>\n<p style=\"text-align: center;\"><span style=\"color: #169179;\"><strong>Instrumentos de evaluación</strong></span><br /></p>\n<ul>\n<li>Rúbrica sencilla adaptada.</li>\n<li>Observación directa.</li>\n<li>Diana de autoevaluación.</li>\n<li>Registro de participación y autonomía.</li>\n</ul>\n<p style=\"text-align: justify;\"><span style=\"color: #d0f5a4;\"><strong>Rúbrica de evaluación: </strong></span>Utilizaremos una rúbrica adaptada para valorar la participación, el uso de herramientas digitales y el trabajo realizado durante el proyecto.</p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Diseño sin título-2.png\" width=\"555\" height=\"392\" alt=\"\" /></p>\n<p style=\"text-align: justify;\"><span style=\"color: #d0f5a4;\"><strong>Diana de autoevaluación:</strong></span> La diana permitirá que el alumnado reflexione sobre su propio aprendizaje de forma visual y sencilla.</p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Diseño sin título.png\" width=\"555\" height=\"393\" alt=\"\" /></p>\n<p style=\"text-align: center;\"><em>Reflexionamos sobre nuestro aprendizaje y aprendemos a mejorar paso a paso.</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfmn6n6-rvpows19w</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfmn6n6-rvpows19w</odePageId>
+      <odeBlockId>block-1779378185667-afod9s6vq</odeBlockId>
+      <blockName>Guía didáctica del proyecto</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfmn6n6-rvpows19w</odePageId>
+          <odeBlockId>block-1779378185667-afod9s6vq</odeBlockId>
+          <odeIdeviceId>idevice-1779378185665-dbjln87cr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Este proyecto está dirigido al alumnado de Educación Primaria atendido en el Aula de Apoyo a la Integración.</p>
+<p style="text-align: justify;">A través de metodologías activas y herramientas digitales accesibles, se pretende desarrollar la competencia digital, la autonomía, la participación y el uso seguro de la tecnología.</p>
+<p style="text-align: justify;">El proyecto se adapta a las necesidades del alumnado siguiendo principios del Diseño Universal para el Aprendizaje (DUA).</p>
+<p style="text-align: center;"><span style="color: #ffb863;"><strong>Relación entre tareas y criterios de evaluación</strong></span></p>
+<p style="text-align: center;"><span style="color: #000000;"><strong><img src="{{context_path}}/content/resources/Captura de pantalla 2026-05-21 a las 17.49.17.png" width="1470" height="832" alt="" /></strong></span></p>
+<p style="text-align: center;"><span style="color: #b96ad9;"><strong>Metodología y atención a la diversidad</strong></span><br /></p>
+<ul>
+<li>Uso de apoyos visuales.</li>
+<li>Actividades manipulativas y digitales.</li>
+<li>Aprendizaje cooperativo guiado.</li>
+<li>Adaptación de tareas y tiempos.</li>
+<li>Uso de pictogramas y herramientas accesibles.</li>
+</ul>
+<p style="text-align: center;"><span style="color: #97ecf7;"><strong>Recomendaciones para el profesorado</strong></span></p>
+<ul>
+<li style="text-align: justify;">Favorecer la participación activa.</li>
+<li style="text-align: justify;">Adaptar el nivel de ayuda según las necesidades.</li>
+<li style="text-align: justify;">Priorizar actividades visuales y funcionales.</li>
+<li style="text-align: justify;">Utilizar la tecnología como herramienta de apoyo al aprendizaje.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779378185665-dbjln87cr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Este proyecto está dirigido al alumnado de Educación Primaria atendido en el Aula de Apoyo a la Integración.</p>\n<p style=\"text-align: justify;\">A través de metodologías activas y herramientas digitales accesibles, se pretende desarrollar la competencia digital, la autonomía, la participación y el uso seguro de la tecnología.</p>\n<p style=\"text-align: justify;\">El proyecto se adapta a las necesidades del alumnado siguiendo principios del Diseño Universal para el Aprendizaje (DUA).</p>\n<p style=\"text-align: center;\"><span style=\"color: #ffb863;\"><strong>Relación entre tareas y criterios de evaluación</strong></span></p>\n<p style=\"text-align: center;\"><span style=\"color: #000000;\"><strong><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-05-21 a las 17.49.17.png\" width=\"1470\" height=\"832\" alt=\"\" /></strong></span></p>\n<p style=\"text-align: center;\"><span style=\"color: #b96ad9;\"><strong>Metodología y atención a la diversidad</strong></span><br /></p>\n<ul>\n<li>Uso de apoyos visuales.</li>\n<li>Actividades manipulativas y digitales.</li>\n<li>Aprendizaje cooperativo guiado.</li>\n<li>Adaptación de tareas y tiempos.</li>\n<li>Uso de pictogramas y herramientas accesibles.</li>\n</ul>\n<p style=\"text-align: center;\"><span style=\"color: #97ecf7;\"><strong>Recomendaciones para el profesorado</strong></span></p>\n<ul>\n<li style=\"text-align: justify;\">Favorecer la participación activa.</li>\n<li style=\"text-align: justify;\">Adaptar el nivel de ayuda según las necesidades.</li>\n<li style=\"text-align: justify;\">Priorizar actividades visuales y funcionales.</li>\n<li style=\"text-align: justify;\">Utilizar la tecnología como herramienta de apoyo al aprendizaje.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfmn6n6-rl9haa8gf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfmn6n6-rl9haa8gf</odePageId>
+      <odeBlockId>block-1779379032488-96seq31x5</odeBlockId>
+      <blockName>Créditos del proyecto</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfmn6n6-rl9haa8gf</odePageId>
+          <odeBlockId>block-1779379032488-96seq31x5</odeBlockId>
+          <odeIdeviceId>idevice-1779379032486-inbrfoqei</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Autoría</strong><br /><em>Proyecto elaborado por Paula Luque Cruz para la formación en Competencia Digital Docente B2.</em></p>
+<p style="text-align: justify;"><strong>Descripción</strong><em><br /></em>Proyecto dirigido al alumnado de Educación Primaria atendido en el Aula de Apoyo a la Integración, centrado en el desarrollo de la competencia digital mediante metodologías activas, herramientas digitales accesibles y principios DUA.</p>
+<p><strong>Recursos utilizados</strong><br /></p>
+<ul>
+<li>Canva</li>
+<li>ARASAAC</li>
+<li>Wordwall</li>
+<li>Moodle Centros</li>
+<li>Recursos digitales educativos de uso libre</li>
+</ul>
+<p><strong>Licencia</strong><br /><em>Este proyecto se comparte bajo licencia Creative Commons Reconocimiento – Compartir Igual 4.0.</em></p>
+<p><em>Imágenes e ilustraciones utilizadas con finalidad educativa.</em></p>
+<p><em></em><br /></p>
+<p><a href="https://drive.google.com/file/d/1drIw6OlSVgXxYczNBHuarhgvDc0vxnFn/view?usp=share_link" title="">Descargar archivo editable del proyecto</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779379032486-inbrfoqei","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Autoría</strong><br /><em>Proyecto elaborado por Paula Luque Cruz para la formación en Competencia Digital Docente B2.</em></p>\n<p style=\"text-align: justify;\"><strong>Descripción</strong><em><br /></em>Proyecto dirigido al alumnado de Educación Primaria atendido en el Aula de Apoyo a la Integración, centrado en el desarrollo de la competencia digital mediante metodologías activas, herramientas digitales accesibles y principios DUA.</p>\n<p><strong>Recursos utilizados</strong><br /></p>\n<ul>\n<li>Canva</li>\n<li>ARASAAC</li>\n<li>Wordwall</li>\n<li>Moodle Centros</li>\n<li>Recursos digitales educativos de uso libre</li>\n</ul>\n<p><strong>Licencia</strong><br /><em>Este proyecto se comparte bajo licencia Creative Commons Reconocimiento – Compartir Igual 4.0.</em></p>\n<p><em>Imágenes e ilustraciones utilizadas con finalidad educativa.</em></p>\n<p><em></em><br /></p>\n<p><a href=\"https://drive.google.com/file/d/1drIw6OlSVgXxYczNBHuarhgvDc0vxnFn/view?usp=share_link\" title=\"\">Descargar archivo editable del proyecto</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
